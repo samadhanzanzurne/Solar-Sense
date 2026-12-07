@@ -1,0 +1,3 @@
+"""
+SolarSense Backend API Module
+"""

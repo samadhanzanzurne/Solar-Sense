@@ -1,0 +1,60 @@
+{
+  "feature_cols": [
+    "ambient_temp",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos",
+    "gen_lag_1d",
+    "gen_lag_7d",
+    "gen_roll7d"
+  ],
+  "target_col": "generation_norm",
+  "val_metrics": {
+    "rmse": 0.013835454359650612,
+    "mae": 0.01051973644644022
+  },
+  "best_round": 197,
+  "hyperparams": {
+    "n_estimators": 200,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "early_stopping_rounds": 30
+  },
+  "top_features": [
+    {
+      "feature": "hour_cos",
+      "importance": 0.6527827978134155
+    },
+    {
+      "feature": "hour_sin",
+      "importance": 0.2078736424446106
+    },
+    {
+      "feature": "gen_lag_1d",
+      "importance": 0.09768544882535934
+    },
+    {
+      "feature": "gen_lag_7d",
+      "importance": 0.02214975282549858
+    },
+    {
+      "feature": "doy_sin",
+      "importance": 0.010850504040718079
+    },
+    {
+      "feature": "gen_roll7d",
+      "importance": 0.007469902280718088
+    },
+    {
+      "feature": "ambient_temp",
+      "importance": 0.0007099895155988634
+    },
+    {
+      "feature": "doy_cos",
+      "importance": 0.0004779418231919408
+    }
+  ]
+}
